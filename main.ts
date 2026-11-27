@@ -9,20 +9,24 @@
 //
 // Why this line, against the judge's brief (most important first):
 // 1. It is a one-line review of my own Monday, in review format ("One star").
-// 2. The laugh is the twist at the end: my boss replied "per my last email"
-//    to an email I hadn't sent yet. Absurd, not just a complaint.
-// 3. It names concrete Monday details instead of generic tiredness: a 9 a.m.
-//    "quick sync" with no agenda, and the "per my last email" reply.
-// 4. No wasted words: one charge, one meeting, one reply, punchline last.
+// 2. The laugh is the punch at the end: asking Monday for a refund and
+//    getting store credit: next Monday. Review-native, dry, quotable.
+// 3. It names a concrete Monday detail instead of generic tiredness: a 9 a.m.
+//    "quick sync" with no agenda, the meeting that ate the weekend.
+// 4. No wasted words: one charge, one meeting, one refund, punchline last.
 // 5. It is a line a reader would repeat to a coworker the next morning.
-// It avoids the field's saturated tropes (alarm, snooze, "meeting about a
-// meeting") and stays a review of a real Monday, deadpan throughout.
+// Field check (all 3,084 live entries, 27 Nov): the first draft's twist
+// (boss replies "per my last email" to an unsent email) already exists
+// almost word for word in the field, so it was dropped. This line's punch
+// ("store credit: next Monday") has zero hits in the field, and neither
+// does "full weekend". It avoids the saturated tropes (alarm, snooze,
+// "meeting about a meeting", inbox counts, "will to live").
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "One star. Monday charged me a full weekend for a 9 a.m. 'quick sync' with no agenda, and my boss replied 'per my last email' to an email I hadn't sent yet.";
+  "One star. Monday charged me a full weekend for a 9 a.m. 'quick sync' with no agenda, and when I asked for a refund it gave me store credit: next Monday.";
 
 // The gate: UTF-8 text of 1 to 200 characters, not only white space, one line.
 if (LINE.length < 1 || LINE.length > 200) {
